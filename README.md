@@ -117,5 +117,7 @@ Animaciones infantiles con estilo de papel recortado sobre el sistema solar, la 
 ## Tecnologías
 
 - **Interfaces web** · React, Angular, JavaScript y TypeScript.
-- **Backend y datos** · Python, FastAPI, Flask, Node.js, Express, NestJS, PostgreSQL, MongoDB y SQLite.
+- **3D y videojuegos** · Three.js, Unity y C#.
+- **Backend y datos** · Java, Spring Boot, Python, FastAPI, Flask, Node.js, Express, NestJS, PostgreSQL, MongoDB y SQLite.
+- **Automatización** · Google Apps Script.
 - **Tiempo real y despliegue** · WebSockets, Redis, Docker y Docker Compose.
